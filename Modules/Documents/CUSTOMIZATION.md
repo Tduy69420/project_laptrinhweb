@@ -303,3 +303,14 @@ Mọi điểm phụ thuộc chưa có code từ thành viên khác hoặc module
   - Người review kỹ thuật: *Điền tên Leader + TV2/TV3/TV4/TV5 review hợp đồng liên thành viên.*
   - Người tích hợp lên repo gốc: *Chỉ Leader theo mục 3 `CUSTOMIZATION_GUIDE.md`.*
   - Link PR từ fork: *Cập nhật sau khi xác nhận repo gốc `upstream` và tạo fork cá nhân.*
+
+
+## DOC-W1-04 · Thành viên 4 · Tuần 1
+
+- **Nhiệm vụ:** Thiết kế ACL và phạm vi chia sẻ tài liệu, thư mục.
+- **Căn cứ:** [DOC-FR-04, DOC-MF-04, DOC-AC-04 và DOC-RQ-CORE-04](REQUIREMENTS.md). Tuần này tập trung vào người nhận, đối tượng, hành động và giới hạn truy cập. Người nhận không được thấy tên hoặc nội dung của tài liệu ngoài quyền.
+- **Tham khảo:** [Odoo 18 Documents](https://www.odoo.com/documentation/18.0/applications/productivity/documents.html), thao tác chọn người nhận trong hộp Share. Ma trận vai trò và cách kế thừa dưới đây là đề xuất của thành viên 4, chờ xác nhận G0.
+- **Thiết kế ACL:** [Danh mục quyền và ma trận](Design/ACL.md) phân biệt xem, tải, cập nhật, xóa, chia sẻ, xem lịch sử, di chuyển và xuất. Quyền Spatie `access Documents` cho phép vào phân hệ. Quyền trên từng tài liệu phụ thuộc nguồn cấp hợp lệ.
+- **Phạm vi chia sẻ:** [Bảng minh họa](Design/README.md) mô tả chia sẻ cho cá nhân hoặc nhóm trong cùng doanh nghiệp, áp dụng cho một tệp, một thư mục, thư mục kèm tệp trực tiếp hoặc toàn bộ cây.
+- **Chờ xác nhận G0:** Nguồn thành viên nhóm, giới hạn doanh nghiệp, phạm vi mặc định, quyền chia sẻ lại và quyền Super Admin.
+- **Review:** Chờ Leader và nhóm Documents xác nhận.
